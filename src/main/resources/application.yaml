@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: memo-talk
+  datasource:
+    url: jdbc:postgresql://localhost:5432/memotalk
+    username: memotalk
+    password: memotalk
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+logging:
+  level:
+    org.hibernate.SQL: debug
